@@ -1,0 +1,13 @@
+{
+  "name": "gemini-prism-theme",
+  "displayName": "Gemini Prism",
+  "description": "复刻 Gemini iOS 生图流光特效的极简深浅双模式主题。搭载原生 2K 锐利矢量 60 FPS 流体极光与 3D 棱镜微粒动态壁纸，兼顾高对比度阅读与代码语法高亮。",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Ilya",
+    "url": "https://github.com/yskilya"
+  },
+  "homepage": "https://github.com/yskilya/antigravity-theme-gemini-prism",
+  "repository": "https://github.com/yskilya/antigravity-theme-gemini-prism"
+}

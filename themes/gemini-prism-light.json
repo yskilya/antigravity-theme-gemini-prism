@@ -1,0 +1,57 @@
+{
+  "id": "gemini-prism-light",
+  "label": "Gemini Prism",
+  "mode": "light",
+  "seeds": {
+    "background": "#FAFBFD",
+    "foreground": "#15181E",
+    "primary": "#1A64E0",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#1B4EB5",
+    "sidebar": "#F1F3F7",
+    "card": "#FFFFFF",
+    "homeGlow": "#4285F418",
+    "border": "#15181E17",
+    "cardBorder": "#15181E1C",
+    "link": "#1A5ED4",
+    "success": "#137A48",
+    "warning": "#9F5D06",
+    "error": "#C83228",
+    "sidebarStrong": "#E7EBF2",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#15181E30",
+    "cardBorderStrong": "#15181E38"
+  },
+  "syntax": {
+    "comment": "#5E6777",
+    "punctuation": "#566070",
+    "property": "#2E4470",
+    "deleted": "#C83228",
+    "inserted": "#137A48",
+    "tag": "#C43129",
+    "constant": "#7C3AED",
+    "number": "#B34B12",
+    "string": "#147548",
+    "attrName": "#9A5B06",
+    "builtin": "#0E708A",
+    "operator": "#566070",
+    "variable": "#1A1E26",
+    "attrValue": "#147548",
+    "keyword": "#1A5ED4",
+    "function": "#4F46C8",
+    "className": "#9A5B06",
+    "regex": "#B34B12"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
