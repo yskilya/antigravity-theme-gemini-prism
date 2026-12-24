@@ -40,27 +40,27 @@
       <stop offset="100%" stop-color="#FAFBFD" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Zero-Blur Soft Matte Satin Ripple Gradient (Replaces Expensive feGaussianBlur!) -->
+    <!-- Zero-Blur Soft Matte Satin Ripple Gradient -->
     <radialGradient id="ripple-satin" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="47%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="59%" stop-color="#FFFFFF" stop-opacity="0.54"/>
-      <stop offset="69%" stop-color="#FFFFFF" stop-opacity="1.00"/>
-      <stop offset="79%" stop-color="#FFFFFF" stop-opacity="0.50"/>
-      <stop offset="91%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="75%" stop-color="#FFFFFF" stop-opacity="0.54"/>
+      <stop offset="81%" stop-color="#FFFFFF" stop-opacity="1.00"/>
+      <stop offset="87%" stop-color="#FFFFFF" stop-opacity="0.50"/>
+      <stop offset="94%" stop-color="#FFFFFF" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
 
     <!-- Zero-Blur Optical RGB Prism Dispersion Ripple Gradient (Blue -> Mint-Silver -> Coral) -->
     <radialGradient id="ripple-prism" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#6366F1" stop-opacity="0"/>
-      <stop offset="44%" stop-color="#6366F1" stop-opacity="0"/>
-      <stop offset="53%" stop-color="#6366F1" stop-opacity="0.46"/>
-      <stop offset="61%" stop-color="#38BDF8" stop-opacity="0.74"/>
-      <stop offset="69%" stop-color="#14B8A6" stop-opacity="0.80"/>
-      <stop offset="77%" stop-color="#C084FC" stop-opacity="0.70"/>
-      <stop offset="84%" stop-color="#F472B6" stop-opacity="0.54"/>
-      <stop offset="93%" stop-color="#F472B6" stop-opacity="0.10"/>
+      <stop offset="66%" stop-color="#6366F1" stop-opacity="0"/>
+      <stop offset="72%" stop-color="#6366F1" stop-opacity="0.46"/>
+      <stop offset="77%" stop-color="#38BDF8" stop-opacity="0.74"/>
+      <stop offset="81%" stop-color="#14B8A6" stop-opacity="0.80"/>
+      <stop offset="85%" stop-color="#C084FC" stop-opacity="0.70"/>
+      <stop offset="89%" stop-color="#F472B6" stop-opacity="0.54"/>
+      <stop offset="95%" stop-color="#F472B6" stop-opacity="0.10"/>
       <stop offset="100%" stop-color="#F472B6" stop-opacity="0"/>
     </radialGradient>
 
@@ -498,7 +498,7 @@
       </g>
     </pattern>
 
-    <!-- Single Static Cached Halftone Dot Mask (3x Lower GPU Overhead than 3-Pass RGB Masks) -->
+    <!-- Single Static Cached Halftone Dot Mask -->
     <mask id="mask-dots" maskUnits="userSpaceOnUse" x="0" y="0" width="1280" height="720">
       <rect x="-360" y="-360" width="2000" height="1440" fill="url(#pat-curved-dots)" transform="rotate(32 640 360)"/>
     </mask>
@@ -537,67 +537,67 @@
     .au-4 { animation: au4 17.2s linear infinite; }
 
     @keyframes w0 {
-      0% { opacity: 0; transform: rotate(27deg) scale(0.16, 0.14); }
-      2.4% { opacity: 0.96; transform: rotate(28.1deg) scale(0.44, 0.40); }
-      9.2% { opacity: 0.96; transform: rotate(30.5deg) scale(1.22, 1.14); }
-      15.8% { opacity: 0.62; transform: rotate(33.0deg) scale(2.02, 1.90); }
-      18.5%, 100% { opacity: 0; transform: rotate(34.0deg) scale(2.40, 2.28); }
+      0% { opacity: 0; transform: rotate(25.4deg) scale(0.568, 0.551); }
+      2.4% { opacity: 0.96; transform: rotate(26.0deg) scale(0.856, 0.839); }
+      9.2% { opacity: 0.96; transform: rotate(27.4deg) scale(1.317, 1.304); }
+      15.8% { opacity: 0.62; transform: rotate(28.8deg) scale(1.778, 1.778); }
+      18.5%, 100% { opacity: 0; transform: rotate(29.4deg) scale(2.041, 2.041); }
     }
     .w0 { animation: w0 25.6s linear infinite; animation-delay: -24.68s; }
     @keyframes w1 {
-      0% { opacity: 0; transform: rotate(-151deg) scale(0.16, 0.14); }
-      2.4% { opacity: 0.98; transform: rotate(-152.1deg) scale(0.44, 0.40); }
-      9.2% { opacity: 0.98; transform: rotate(-154.5deg) scale(1.22, 1.14); }
-      15.8% { opacity: 0.64; transform: rotate(-156.9deg) scale(2.02, 1.90); }
-      18.5%, 100% { opacity: 0; transform: rotate(-158.0deg) scale(2.40, 2.28); }
+      0% { opacity: 0; transform: rotate(-146.1deg) scale(0.601, 0.583); }
+      2.4% { opacity: 0.98; transform: rotate(-146.7deg) scale(0.889, 0.871); }
+      9.2% { opacity: 0.98; transform: rotate(-148.1deg) scale(1.350, 1.336); }
+      15.8% { opacity: 0.64; transform: rotate(-149.5deg) scale(1.811, 1.811); }
+      18.5%, 100% { opacity: 0; transform: rotate(-150.1deg) scale(2.074, 2.074); }
     }
     .w1 { animation: w1 25.6s linear infinite; animation-delay: -21.56s; }
     @keyframes w2 {
-      0% { opacity: 0; transform: rotate(-26deg) scale(0.16, 0.14); }
-      2.4% { opacity: 0.95; transform: rotate(-24.8deg) scale(0.44, 0.40); }
-      9.2% { opacity: 0.95; transform: rotate(-22.0deg) scale(1.22, 1.14); }
-      15.8% { opacity: 0.62; transform: rotate(-19.2deg) scale(2.02, 1.90); }
-      18.5%, 100% { opacity: 0; transform: rotate(-18.0deg) scale(2.40, 2.28); }
+      0% { opacity: 0; transform: rotate(-24.4deg) scale(0.576, 0.559); }
+      2.4% { opacity: 0.95; transform: rotate(-23.7deg) scale(0.864, 0.847); }
+      9.2% { opacity: 0.95; transform: rotate(-22.1deg) scale(1.325, 1.312); }
+      15.8% { opacity: 0.62; transform: rotate(-20.5deg) scale(1.786, 1.786); }
+      18.5%, 100% { opacity: 0; transform: rotate(-19.9deg) scale(2.049, 2.049); }
     }
     .w2 { animation: w2 25.6s linear infinite; animation-delay: -18.23s; }
     @keyframes w3 {
-      0% { opacity: 0; transform: rotate(153deg) scale(0.16, 0.14); }
-      2.4% { opacity: 0.97; transform: rotate(151.8deg) scale(0.44, 0.40); }
-      9.2% { opacity: 0.97; transform: rotate(149.0deg) scale(1.22, 1.14); }
-      15.8% { opacity: 0.63; transform: rotate(146.2deg) scale(2.02, 1.90); }
-      18.5%, 100% { opacity: 0; transform: rotate(145.0deg) scale(2.40, 2.28); }
+      0% { opacity: 0; transform: rotate(146.1deg) scale(0.609, 0.591); }
+      2.4% { opacity: 0.97; transform: rotate(145.5deg) scale(0.897, 0.879); }
+      9.2% { opacity: 0.97; transform: rotate(143.9deg) scale(1.358, 1.344); }
+      15.8% { opacity: 0.63; transform: rotate(142.3deg) scale(1.819, 1.819); }
+      18.5%, 100% { opacity: 0; transform: rotate(141.6deg) scale(2.082, 2.082); }
     }
     .w3 { animation: w3 25.6s linear infinite; animation-delay: -15.16s; }
     @keyframes w4 {
-      0% { opacity: 0; transform: rotate(-156deg) scale(0.16, 0.14); }
-      2.4% { opacity: 0.96; transform: rotate(-155.1deg) scale(0.44, 0.40); }
-      9.2% { opacity: 0.96; transform: rotate(-153.0deg) scale(1.22, 1.14); }
-      15.8% { opacity: 0.62; transform: rotate(-150.9deg) scale(2.02, 1.90); }
-      18.5%, 100% { opacity: 0; transform: rotate(-150.0deg) scale(2.40, 2.28); }
+      0% { opacity: 0; transform: rotate(-156.1deg) scale(0.716, 0.695); }
+      2.4% { opacity: 0.96; transform: rotate(-155.6deg) scale(1.004, 0.984); }
+      9.2% { opacity: 0.96; transform: rotate(-154.4deg) scale(1.465, 1.450); }
+      15.8% { opacity: 0.62; transform: rotate(-153.2deg) scale(1.926, 1.926); }
+      18.5%, 100% { opacity: 0; transform: rotate(-152.6deg) scale(2.189, 2.189); }
     }
     .w4 { animation: w4 25.6s linear infinite; animation-delay: -11.78s; }
     @keyframes w5 {
-      0% { opacity: 0; transform: rotate(33deg) scale(0.16, 0.14); }
-      2.4% { opacity: 0.97; transform: rotate(32.1deg) scale(0.44, 0.40); }
-      9.2% { opacity: 0.97; transform: rotate(30.0deg) scale(1.22, 1.14); }
-      15.8% { opacity: 0.63; transform: rotate(27.9deg) scale(2.02, 1.90); }
-      18.5%, 100% { opacity: 0; transform: rotate(27.0deg) scale(2.40, 2.28); }
+      0% { opacity: 0; transform: rotate(34.9deg) scale(0.700, 0.679); }
+      2.4% { opacity: 0.97; transform: rotate(34.3deg) scale(0.988, 0.968); }
+      9.2% { opacity: 0.97; transform: rotate(33.1deg) scale(1.449, 1.434); }
+      15.8% { opacity: 0.63; transform: rotate(31.9deg) scale(1.909, 1.909); }
+      18.5%, 100% { opacity: 0; transform: rotate(31.4deg) scale(2.173, 2.173); }
     }
     .w5 { animation: w5 25.6s linear infinite; animation-delay: -8.68s; }
     @keyframes w6 {
-      0% { opacity: 0; transform: rotate(146deg) scale(0.16, 0.14); }
-      2.4% { opacity: 0.95; transform: rotate(147.1deg) scale(0.44, 0.40); }
-      9.2% { opacity: 0.95; transform: rotate(149.5deg) scale(1.22, 1.14); }
-      15.8% { opacity: 0.62; transform: rotate(151.9deg) scale(2.02, 1.90); }
-      18.5%, 100% { opacity: 0; transform: rotate(153.0deg) scale(2.40, 2.28); }
+      0% { opacity: 0; transform: rotate(156.6deg) scale(0.683, 0.663); }
+      2.4% { opacity: 0.95; transform: rotate(157.2deg) scale(0.971, 0.952); }
+      9.2% { opacity: 0.95; transform: rotate(158.6deg) scale(1.432, 1.418); }
+      15.8% { opacity: 0.62; transform: rotate(160.0deg) scale(1.893, 1.893); }
+      18.5%, 100% { opacity: 0; transform: rotate(160.6deg) scale(2.156, 2.156); }
     }
     .w6 { animation: w6 25.6s linear infinite; animation-delay: -5.40s; }
     @keyframes w7 {
-      0% { opacity: 0; transform: rotate(-33deg) scale(0.16, 0.14); }
-      2.4% { opacity: 0.98; transform: rotate(-34.0deg) scale(0.44, 0.40); }
-      9.2% { opacity: 0.98; transform: rotate(-36.5deg) scale(1.22, 1.14); }
-      15.8% { opacity: 0.64; transform: rotate(-39.0deg) scale(2.02, 1.90); }
-      18.5%, 100% { opacity: 0; transform: rotate(-40.0deg) scale(2.40, 2.28); }
+      0% { opacity: 0; transform: rotate(-34.9deg) scale(0.708, 0.687); }
+      2.4% { opacity: 0.98; transform: rotate(-35.5deg) scale(0.996, 0.976); }
+      9.2% { opacity: 0.98; transform: rotate(-36.9deg) scale(1.457, 1.442); }
+      15.8% { opacity: 0.64; transform: rotate(-38.3deg) scale(1.918, 1.918); }
+      18.5%, 100% { opacity: 0; transform: rotate(-38.9deg) scale(2.181, 2.181); }
     }
     .w7 { animation: w7 25.6s linear infinite; animation-delay: -2.25s; }
   </style>
@@ -613,28 +613,28 @@
     <rect class="au-4" x="-140" y="0" width="1560" height="630" fill="url(#au-4)"/>
   </g>
 
-  <!-- Layer 2: Zero-Blur Matte Satin 4-Corner Ripples (Pure CSS Transform, 0 Filter Passes!) -->
+  <!-- Layer 2: Zero-Blur Matte Satin 4-Corner Gentle Silk Ripples -->
   <g opacity="0.96">
-    <g transform="translate(-85 -55)"><ellipse class="w0" cx="0" cy="0" rx="1000" ry="820" fill="url(#ripple-satin)"/></g>
-    <g transform="translate(1365 775)"><ellipse class="w1" cx="0" cy="0" rx="1000" ry="840" fill="url(#ripple-satin)"/></g>
-    <g transform="translate(-80 770)"><ellipse class="w2" cx="0" cy="0" rx="980" ry="810" fill="url(#ripple-satin)"/></g>
-    <g transform="translate(1365 -55)"><ellipse class="w3" cx="0" cy="0" rx="1000" ry="830" fill="url(#ripple-satin)"/></g>
-    <g transform="translate(1395 795)"><ellipse class="w4" cx="0" cy="0" rx="1060" ry="890" fill="url(#ripple-satin)"/></g>
-    <g transform="translate(-115 -75)"><ellipse class="w5" cx="0" cy="0" rx="1060" ry="880" fill="url(#ripple-satin)"/></g>
-    <g transform="translate(1390 -75)"><ellipse class="w6" cx="0" cy="0" rx="1040" ry="860" fill="url(#ripple-satin)"/></g>
-    <g transform="translate(-110 795)"><ellipse class="w7" cx="0" cy="0" rx="1050" ry="880" fill="url(#ripple-satin)"/></g>
+    <g transform="translate(-759 -360)"><ellipse class="w0" cx="0" cy="0" rx="1500" ry="1420" fill="url(#ripple-satin)"/></g>
+    <g transform="translate(2011 1210)"><ellipse class="w1" cx="0" cy="0" rx="1500" ry="1420" fill="url(#ripple-satin)"/></g>
+    <g transform="translate(-774 1071)"><ellipse class="w2" cx="0" cy="0" rx="1500" ry="1420" fill="url(#ripple-satin)"/></g>
+    <g transform="translate(2019 -496)"><ellipse class="w3" cx="0" cy="0" rx="1500" ry="1420" fill="url(#ripple-satin)"/></g>
+    <g transform="translate(2213 1133)"><ellipse class="w4" cx="0" cy="0" rx="1500" ry="1420" fill="url(#ripple-satin)"/></g>
+    <g transform="translate(-821 -572)"><ellipse class="w5" cx="0" cy="0" rx="1500" ry="1420" fill="url(#ripple-satin)"/></g>
+    <g transform="translate(2180 -389)"><ellipse class="w6" cx="0" cy="0" rx="1500" ry="1420" fill="url(#ripple-satin)"/></g>
+    <g transform="translate(-829 1297)"><ellipse class="w7" cx="0" cy="0" rx="1500" ry="1420" fill="url(#ripple-satin)"/></g>
   </g>
 
   <!-- Layer 3: 3D-Curved Vector Halftone Prism Dispersion Ripples (Single Cached Mask, 0 Blurs!) -->
   <g mask="url(#mask-dots)" opacity="0.56">
-    <g transform="translate(-85 -55)"><ellipse class="w0" cx="0" cy="0" rx="1000" ry="820" fill="url(#ripple-prism)"/></g>
-    <g transform="translate(1365 775)"><ellipse class="w1" cx="0" cy="0" rx="1000" ry="840" fill="url(#ripple-prism)"/></g>
-    <g transform="translate(-80 770)"><ellipse class="w2" cx="0" cy="0" rx="980" ry="810" fill="url(#ripple-prism)"/></g>
-    <g transform="translate(1365 -55)"><ellipse class="w3" cx="0" cy="0" rx="1000" ry="830" fill="url(#ripple-prism)"/></g>
-    <g transform="translate(1395 795)"><ellipse class="w4" cx="0" cy="0" rx="1060" ry="890" fill="url(#ripple-prism)"/></g>
-    <g transform="translate(-115 -75)"><ellipse class="w5" cx="0" cy="0" rx="1060" ry="880" fill="url(#ripple-prism)"/></g>
-    <g transform="translate(1390 -75)"><ellipse class="w6" cx="0" cy="0" rx="1040" ry="860" fill="url(#ripple-prism)"/></g>
-    <g transform="translate(-110 795)"><ellipse class="w7" cx="0" cy="0" rx="1050" ry="880" fill="url(#ripple-prism)"/></g>
+    <g transform="translate(-759 -360)"><ellipse class="w0" cx="0" cy="0" rx="1500" ry="1420" fill="url(#ripple-prism)"/></g>
+    <g transform="translate(2011 1210)"><ellipse class="w1" cx="0" cy="0" rx="1500" ry="1420" fill="url(#ripple-prism)"/></g>
+    <g transform="translate(-774 1071)"><ellipse class="w2" cx="0" cy="0" rx="1500" ry="1420" fill="url(#ripple-prism)"/></g>
+    <g transform="translate(2019 -496)"><ellipse class="w3" cx="0" cy="0" rx="1500" ry="1420" fill="url(#ripple-prism)"/></g>
+    <g transform="translate(2213 1133)"><ellipse class="w4" cx="0" cy="0" rx="1500" ry="1420" fill="url(#ripple-prism)"/></g>
+    <g transform="translate(-821 -572)"><ellipse class="w5" cx="0" cy="0" rx="1500" ry="1420" fill="url(#ripple-prism)"/></g>
+    <g transform="translate(2180 -389)"><ellipse class="w6" cx="0" cy="0" rx="1500" ry="1420" fill="url(#ripple-prism)"/></g>
+    <g transform="translate(-829 1297)"><ellipse class="w7" cx="0" cy="0" rx="1500" ry="1420" fill="url(#ripple-prism)"/></g>
   </g>
 
   <!-- Bottom Edge Seamless Fade -->
